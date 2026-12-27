@@ -1,0 +1,5 @@
+types: (5,3) 110, (4,4) 1310; labelled patterns 176640 of 2^20, 458464 of 2^21
+(6,3) patterns 268435456 uncovered 0
+(5,4) patterns 268435456 uncovered 80880
+density = 1618885/8388608 = 0.192986130714
+REJECT

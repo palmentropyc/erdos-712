@@ -1,0 +1,5 @@
+t7_6: both programs 0.236328125, earlier bound 0.243652344, difference 7.32e-03 ok
+t6_5: both programs 0.306544154, earlier bound 0.312500000, difference 5.96e-03 ok
+t7_4: both programs 0.085203746, earlier bound 0.086523437, difference 1.32e-03 ok
+t6_4: both programs 0.153998799, earlier bound 0.154101000, difference 1.02e-04 ok
+ACCEPT

@@ -1,0 +1,2 @@
+n=9 trials=40 k-sets tested=3360 uncovered=0; density on 200000 independent r-sets 0.30686, exact 0.30654, standard error 0.00103
+ACCEPT
