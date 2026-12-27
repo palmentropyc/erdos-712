@@ -140,11 +140,14 @@ programs to reject it, and feeds them two invalid colour laws (a negative probab
 
 * The random-model method is standard: it appears in [K], [Si], [P], and with colours and random bits in Ma and Zhao [MZ]. Splits into two classes with a parity condition go back to
   Giraud and to de Caen, Kreher and Wiseman, who proved t(2s+1,2s) ≤ 1/4 + 2^(−2s) (quoted from [K]). That gives 17/64 for (7,6) and 65/256 for (9,8). For (7,6) submission bw2uyy (0.257396) came between 17/64 and [S1].
-* The papers of Giraud (1990), de Caen–Kreher–Wiseman (1988) and Sidorenko (1995 survey; Upper bounds for Turán numbers, 1997) could not be opened. Their bounds are quoted from [K], [Si] and [P].
-  Sidorenko's 1997 bound t(r+1,r) ≤ (1+o(1)) ln r/(2r) is asymptotic. Its Construction 4 is quoted in [HSR] (Theorem 9) and, with a proof, in [BG] (Lemma 7.2). In the limit it gives the minimum over l of
-  1/(2l) + ½(3 + r/(l−1))(1−1/l)^r, which is 0.375, 0.3203 and 0.2715 at r = 5, 6, 8 (l = 2 each time), weaker than the earlier bounds in the table of section 1. Table I of [HS] lists 5/16 and 17/64 as
-  the known upper bounds for r = 5 and 6, and [K] names only the bound of de Caen, Kreher and Wiseman and that of Kim and Roush, (1+2 ln r)/r, as effective for small r. Other constructions in the
-  1995 and 1997 papers were not checked by us.
+* The papers of Giraud (1990) and de Caen–Kreher–Wiseman (1988) and Sidorenko's 1995 survey could not be opened. Their bounds are quoted from [K], [Si], [P] and [S97].
+* [S97] was read in full after the first version of this text (27 December 2026). It contains none of the five bounds and nothing smaller. It states t(2s+1,2s) ≤ 1/4 + 2^(−2s) as its
+  inequality (11) and says that this gives the best known estimate for t(5,4) and t(7,6), that is, 5/16 and 17/64. For t(9,8) it says that (11) "already can be improved", but gives no value.
+  Its own bound t(r+1,r) ≤ (1+o(1)) ln r/(2r) is asymptotic. We evaluated its constructions at our parameters: Construction 4 gives 0.375, 0.3203 and 0.2715 for r = 5, 6, 8 (two classes each
+  time), Construction 1 gives 0.3125 and 0.2735 for r = 6, 8, Construction 3 is weaker, and the lifting inequality t(k,r) ≤ t(k−1,r−1) leaves 5/16, 17/64 and 65/256 for (6,5), (7,6) and (9,8).
+  For r = 4 its general inequalities give t(7,4) ≤ 1/8 and t(6,4) ≤ 27/125. All of these are larger than the bounds proved here. Construction 4 is also quoted in [HSR] (Theorem 9) and [BG] (Lemma 7.2).
+* Table I of [HS] lists 5/16 and 17/64 as the known upper bounds for r = 5 and 6, and [K] names only the bound of de Caen, Kreher and Wiseman and that of Kim and Roush, (1+2 ln r)/r, as effective
+  for small r. The constructions in the 1995 survey were not checked by us.
 * Lower bounds are far away: for example t(6,5) ≥ 0.23436693 [E], and t(7,6) ≥ 1/6, t(9,8) ≥ 1/8 by the general bound t(r+1,r) ≥ 1/r.
 
 ## References (all opened, unless said otherwise above)
@@ -152,6 +155,7 @@ programs to reject it, and feeds them two invalid colour laws (a negative probab
 * [S1] Submission pqma4r on https://erdosproblemaday.com/problem/712 (t(7,6) ≤ 499/2048, verified there).
 * [K] P. Keevash, Hypergraph Turán problems (survey, 2011), section 9.
 * [Si] A. Sidorenko, On Turán numbers of the complete 4-graphs, https://arxiv.org/abs/2009.12955
+* [S97] A. Sidorenko, Upper bounds for Turán numbers, J. Combin. Theory Ser. A 77 (1997) 134–147, https://doi.org/10.1006/jcta.1996.2739
 * [P] O. Pikhurko, Constructions of Turán systems that are tight up to a multiplicative constant, https://arxiv.org/abs/2406.07443
 * [GKPW] Gao, Kuang, Pikhurko, Wang, https://arxiv.org/abs/2608.23967 (t(r+1,r) ≤ 2/(1+⌊(r+1)/2⌋), weaker at these r).
 * [MZ] Ma, Zhao, Turán's conjecture for complete 3-uniform hypergraphs is false, https://arxiv.org/abs/2612.29241

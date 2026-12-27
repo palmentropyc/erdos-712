@@ -45,9 +45,9 @@ Only the newest 25 DataCite records and 10 OpenAlex records were listed per quer
 
 ## Doubts
 
-* Not opened: Giraud 1990, de Caen–Kreher–Wiseman 1988, Sidorenko 1995 and 1997 (publisher pages blocked automated access). A separate referee agent found Construction 4 of the 1997 paper quoted in
-  arXiv:0712.2857 (Theorem 9) and arXiv:2204.04568 (Lemma 7.2). Its limit is 0.375, 0.3203, 0.2715 at r = 5, 6, 8, weaker than the older bounds used for comparison. The other constructions of those papers
-  remain unchecked; the 1997 paper is open access for a human reader.
+* Not opened: Giraud 1990, de Caen–Kreher–Wiseman 1988, Sidorenko 1995.
+* Sidorenko 1997 was read in full on 27 December 2026, after the submission; Daniel Seijo downloaded the open-access copy by hand, because the publisher does not allow automated access. No bound in it is
+  as small as ours; the comparison is in PROOF.md, section 7. The sentence in body.md that the 1997 paper was not accessible describes the state at the time of the submission.
 * The (6,4) gain (about 0.0001) comes from more colour classes and more parameters than in Sidorenko's example, not from a new idea.
 * Both programs for each check were written by the same AI model.
 
